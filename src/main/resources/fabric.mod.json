@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "visualmod",
+  "version": "1.0.0",
+  "name": "Visual Mod",
+  "environment": "client",
+  "entrypoints": { "client": ["visualmod.VisualMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
